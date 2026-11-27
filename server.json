@@ -3,12 +3,12 @@
   "name": "io.github.theluckystrike/raw-to-cooked-weight-mcp",
   "title": "Raw to Cooked Weight MCP",
   "description": "Raw to cooked weight of meat and poultry by cut and cooking method from USDA cooking yields.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/raw-to-cooked-weight-mcp",
     "source": "github"
   },
-  "websiteUrl": "https://recipetool.net/tools/raw-to-cooked-weight-calculator",
+  "websiteUrl": "https://www.mcpstamp.com/free-servers/raw-to-cooked-weight-mcp/",
   "remotes": [
     {
       "type": "streamable-http",
